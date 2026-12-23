@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please credit WaterDamageRepair.Now and link to the page below."
+title: "Insurance claims after the February 2021 Texas freeze, by ZIP code"
+type: dataset
+authors:
+  - name: "WaterDamageRepair.Now"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+url: "https://waterdamagerepair.now/insurance/texas-freeze-claims"
